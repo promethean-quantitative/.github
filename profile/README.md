@@ -1,9 +1,5 @@
 # 👁️ Promethean
 
-Systematic trading infrastructure
-
----
-
 Prometheum Quantitative builds proprietary technology.
 
 ## License
